@@ -1,38 +1,41 @@
-# Hi there 👋, I'm Syed Ali
+# Syed Muhammad Ali
+Full-Stack Engineer · Blockchain & AI Developer  
+Karachi, Pakistan · syedali00896@gmail.com · +92 311 0102468
 
-**Developer | Typescript | Next.js | React Native | Node.js | Solidity**
+## About
+I build scalable web and mobile products, dApps, and AI agents. 6+ years delivering production systems from MVP to growth. I lead engineering, design monorepos, optimize smart contracts, and ship performant serverless backends.
+
+## Tech & Tools
+- **Languages:** TypeScript, JavaScript, Solidity  
+- **Frontend:** React, Next.js, React Native, Redux/RTK, Apollo  
+- **Backend:** Node.js, Serverless (AWS Lambda, API Gateway), GraphQL, Docker  
+- **DB / Infra:** MongoDB, Redis, S3, CI/CD (Fastlane)  
+- **Blockchain:** Ethereum, Polygon, Binance, NEAR, Hyperledger Fabric  
+- **Other:** Stripe, IAP (Google/Apple), Sentry, Mixpanel
+
+## Selected Projects
+- **Habit Driven** — AI-powered habit tracker (React Native, Next.js, AWS Serverless, in-app AI assistant, Stripe/IAP).  
+- **Heera Digital** — Ethereum L1/L2 NFT platform for digital rights and key recovery.  
+- **Momentize** — Multi-chain NFT trading platform (NEAR, Ethereum, Polygon).  
+- **Americamp, Hebber, Pawzy, Edushare** — Mobile/web products with payments, localization, and media handling.
+
+## Experience (high level)
+- Team Lead / Senior Software Engineer — Life Apps Solutions (remote, USA)  
+- Blockchain Developer — Geeks Of Kolachi (Karachi)  
+- Software Engineer — LucidSpring (remote, Canada)  
+- Junior Software Engineer — Attribe Solutions (Karachi)
+
+## Smart Contracts / On-chain
+- 0x1916fa6bFB0540CD180fE911e5b914f017A5290c  
+- 0x28C3Fc13c4C433451E540B1EF7cC7607038903EA
+
+## Languages
+- English (B2) · Urdu/Hindi (native)
+
+## Contact & Links
+- LinkedIn: https://www.linkedin.com/in/syedali00896  
+- Email: syedali00896@gmail.com
 
 ---
 
-## 🚀 About Me
-
-I'm a passionate developer with a background in Computer Systems Engineering. My journey started as a Frontend Development intern, where I quickly progressed to Junior Software Engineer. I believe in "failing fast to achieve the best results" and that strong fundamentals are the foundation for building great things.
-
-## 🌟 Skills
-
-- **Languages & Frameworks:** Typescript, Next.js, React Native, Node.js, Solidity
-- **Special Interests:** AI, Mobile Development, Blockchain
-
-## 💼 Featured Projects
-
-- **Habit Driven** — Building healthy habits, one step at a time.
-- **ServeBoard:** [serveboard.thecateringplanners.com](https://serveboard.thecateringplanners.com/)
-
-## 🌱 My Philosophy
-
-> You should fail fast to achieve best results.  
-> Make the fundamentals strong in order to build something big.
-
-## 👀 What I’m Working On
-
-- Exploring **AI** and **Blockchain** technologies
-- Building mobile experiences with **React Native**
-- Learning how to transform industries with emerging tech
-
-## 📫 Connect with Me
-
-- [LinkedIn](https://www.linkedin.com/in/syedali00896/)
-
----
-
-Thanks for visiting my profile! Feel free to reach out or check out my projects.
+> Want this as a polished GitHub README with badges, stats, and project links added? Tell me which projects to link and which badges you prefer.
